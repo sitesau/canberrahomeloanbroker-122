@@ -1,0 +1,29 @@
+{
+  "wheel_id": 1053,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-122",
+  "project": "mortgage-broker-canberra-signs-you-need-fe87a74437098073f7a5d50",
+  "parent_t1_ref": "canberrahomeloanbroker-161",
+  "node_role": "feeder",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra signs you need",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-canberra-signs-you-need-fe87a74437098073f7a5d50/",
+  "tier": "T2",
+  "writeback_nonce": "53aa6205921d7ddd",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/mortgage-broker-canberra-how-to-choose-5f3048821631e035d71286f8/",
+      "anchor": "Mortgage Broker Canberra How to Choose: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    },
+    {
+      "target_url": "https://sitesau.github.io/canberrahomeloanbroker-121/",
+      "anchor": "the related guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
